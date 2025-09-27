@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\bin\Debug\List.exe.config
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\bin\Debug\List.exe
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\bin\Debug\List.pdb
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\obj\Debug\List.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\obj\Debug\List.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\obj\Debug\List.exe
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\obj\Debug\List.pdb
+C:\Users\Pooja\Desktop\Collection\Generic\List\List\obj\Debug\List.exe.config

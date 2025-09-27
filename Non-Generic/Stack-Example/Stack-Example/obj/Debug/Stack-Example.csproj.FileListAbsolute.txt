@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Stack-Example\Stack-Example\bin\Debug\Stack-Example.exe.config
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Stack-Example\Stack-Example\bin\Debug\Stack-Example.exe
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Stack-Example\Stack-Example\bin\Debug\Stack-Example.pdb
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Stack-Example\Stack-Example\obj\Debug\Stack-Example.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Stack-Example\Stack-Example\obj\Debug\Stack-Example.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Stack-Example\Stack-Example\obj\Debug\Stack-Example.exe
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Stack-Example\Stack-Example\obj\Debug\Stack-Example.pdb

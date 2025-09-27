@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Quee-Example\Quee-Example\bin\Debug\Quee-Example.exe.config
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Quee-Example\Quee-Example\bin\Debug\Quee-Example.exe
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Quee-Example\Quee-Example\bin\Debug\Quee-Example.pdb
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Quee-Example\Quee-Example\obj\Debug\Quee-Example.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Quee-Example\Quee-Example\obj\Debug\Quee-Example.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Quee-Example\Quee-Example\obj\Debug\Quee-Example.exe
+C:\Users\Pooja\Desktop\Collection\Non-Generic\Quee-Example\Quee-Example\obj\Debug\Quee-Example.pdb

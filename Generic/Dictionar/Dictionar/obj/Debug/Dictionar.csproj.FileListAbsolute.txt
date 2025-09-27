@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\bin\Debug\Dictionar.exe.config
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\bin\Debug\Dictionar.exe
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\bin\Debug\Dictionar.pdb
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\obj\Debug\Dictionar.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\obj\Debug\Dictionar.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\obj\Debug\Dictionar.exe
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\obj\Debug\Dictionar.pdb
+C:\Users\Pooja\Desktop\Collection\Generic\Dictionar\Dictionar\obj\Debug\Dictionar.exe.config
